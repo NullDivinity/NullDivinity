@@ -1,16 +1,23 @@
-## Hi there 👋
+<div data-importer="socials" align="center">
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+</div>
 
-<!--
-**NullDivinity/NullDivinity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<h1 data-importer="text" align="center">Olá</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h3 data-importer="text" align="left">Sobre mim</h3>
+
+###
+
+<p data-importer="text" align="left">Meu nome é Pedro bastos, tenho 20 anos e estudo cibersegurança<br>Estou cursando Segurança da informação e Defesa cibernética no Instituto Infnet</p>
+
+###
+
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=FFFFFF&strokeWidth=-1&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
+</div>
+
+###
