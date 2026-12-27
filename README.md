@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Pedro Bastos. Segurança de aplicações (AppSec) com base em desenvolvimento iOS. Ao lado, um login que aceitava tentativas sem limite e a versão que barra o ataque.">
+  <img src="./assets/banner.svg" width="100%" alt="Cadeado de segredo com as letras girando até formar Pedro Bastos. AppSec, segurança de aplicações. Já programei apps. Agora estudo como são invadidos e como proteger.">
 </p>
 
 <p align="center">
